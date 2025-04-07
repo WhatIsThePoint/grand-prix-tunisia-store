@@ -1,3 +1,4 @@
+
 import type { Config } from "tailwindcss";
 
 export default {
@@ -61,7 +62,16 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
-				}
+				},
+				// F1 themed colors
+				f1: {
+					'red': '#FF1E00',
+					'black': '#121212',
+					'carbon': '#2C2C2C',
+					'yellow': '#FFBF00',
+					'green': '#00FF7F',
+					'gray': '#E6E6E6',
+				},
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
@@ -70,26 +80,51 @@ export default {
 			},
 			keyframes: {
 				'accordion-down': {
-					from: {
-						height: '0'
-					},
-					to: {
-						height: 'var(--radix-accordion-content-height)'
-					}
+					from: { height: '0' },
+					to: { height: 'var(--radix-accordion-content-height)' }
 				},
 				'accordion-up': {
-					from: {
-						height: 'var(--radix-accordion-content-height)'
+					from: { height: 'var(--radix-accordion-content-height)' },
+					to: { height: '0' }
+				},
+				'speed-fade-in': {
+					'0%': { 
+						opacity: '0',
+						transform: 'translateX(-20px)'
 					},
-					to: {
-						height: '0'
+					'100%': {
+						opacity: '1',
+						transform: 'translateX(0)'
 					}
+				},
+				'smoke-drift': {
+					'0%': { 
+						opacity: '0.3',
+						transform: 'translateX(0) scale(1)'
+					},
+					'100%': {
+						opacity: '0',
+						transform: 'translateX(20px) scale(1.5)'
+					}
+				},
+				'rev-counter': {
+					'0%': { transform: 'rotate(-30deg)' },
+					'50%': { transform: 'rotate(210deg)' },
+					'100%': { transform: 'rotate(-30deg)' }
 				}
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
-				'accordion-up': 'accordion-up 0.2s ease-out'
-			}
+				'accordion-up': 'accordion-up 0.2s ease-out',
+				'speed-fade-in': 'speed-fade-in 0.5s ease-out',
+				'smoke-drift': 'smoke-drift 3s ease-out infinite',
+				'rev-counter': 'rev-counter 8s ease-in-out infinite'
+			},
+			backgroundImage: {
+				'carbon-fiber': "url('/carbon-fiber.png')",
+				'hero-pattern': "linear-gradient(to right, rgba(0,0,0,0.7), rgba(0,0,0,0.5)), url('/hero-bg.jpg')",
+				'speed-gradient': "linear-gradient(90deg, #FF1E00, #121212)",
+			},
 		}
 	},
 	plugins: [require("tailwindcss-animate")],
