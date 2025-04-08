@@ -7,6 +7,7 @@ import { ArrowLeft, Minus, Plus, ShoppingCart, Tag } from 'lucide-react';
 import { Product, useCart } from '@/contexts/CartContext';
 import { Button } from '@/components/ui/button';
 import { productData } from '@/data/products';
+import MapPin from '@/components/MapPin';
 
 const ProductDetail = () => {
   const { id } = useParams<{ id: string }>();
