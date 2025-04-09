@@ -5,6 +5,7 @@ import FeaturedProducts from '@/components/FeaturedProducts';
 import BestSellerSection from '@/components/BestSellerSection';
 import NextRaceFeature from '@/components/NextRaceFeature';
 import LimitedEditionAlert from '@/components/LimitedEditionAlert';
+import SocialMediaFeeds from '@/components/SocialMediaFeeds';
 import Footer from '@/components/Footer';
 
 const Index = () => {
@@ -17,6 +18,7 @@ const Index = () => {
         <FeaturedProducts />
         <BestSellerSection />
         <NextRaceFeature />
+        <SocialMediaFeeds />
       </main>
       <Footer />
     </div>
