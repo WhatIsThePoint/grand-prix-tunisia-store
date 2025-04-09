@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { Trophy, Car, Printer3D, ShoppingBag, ChevronRight } from 'lucide-react';
+import { Trophy, Car, Printer, ShoppingBag, ChevronRight } from 'lucide-react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
@@ -60,7 +60,7 @@ const About = () => {
             
             <div className="bg-f1-carbon p-6 rounded-md text-center hover:transform hover:scale-105 transition-all duration-300">
               <div className="bg-f1-red w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Printer3D className="w-8 h-8 text-white" />
+                <Printer className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-bold mb-2">Innovation</h3>
               <p className="text-f1-gray">We leverage cutting-edge 3D printing technology to create unique pieces that can't be found elsewhere.</p>
