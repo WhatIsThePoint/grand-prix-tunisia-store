@@ -1,4 +1,3 @@
-
 import { Product } from '@/contexts/CartContext';
 
 export const productData: Product[] = [
@@ -128,6 +127,124 @@ export const productData: Product[] = [
     description: "Stainless steel Williams Racing water bottle. 500ml capacity.",
     category: "Accessories",
     location: "All",
+    inStock: true
+  },
+  {
+    id: 13,
+    name: "Monaco Grand Prix 3D Track Poster",
+    price: 59.99,
+    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1170&ixlib=rb-4.0.3",
+    description: "Detailed 3D printed poster of the iconic Monaco Grand Prix circuit. Perfect wall art for F1 enthusiasts.",
+    category: "3D Track Posters",
+    location: "Monaco",
+    inStock: true,
+    featured: true
+  },
+  {
+    id: 14,
+    name: "Silverstone 3D Track Poster",
+    price: 49.99,
+    image: "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?auto=format&fit=crop&q=80&w=1170&ixlib=rb-4.0.3",
+    description: "3D printed wall art featuring the historic Silverstone circuit layout with elevation details.",
+    category: "3D Track Posters",
+    location: "Silverstone",
+    inStock: true
+  },
+  {
+    id: 15,
+    name: "Spa-Francorchamps 3D Track Poster",
+    price: 54.99,
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1170&ixlib=rb-4.0.3",
+    description: "Intricately detailed 3D printed poster of the challenging Spa-Francorchamps circuit with Eau Rouge highlight.",
+    category: "3D Track Posters",
+    location: "Monaco",
+    inStock: true,
+    limitedStock: true
+  },
+  {
+    id: 16,
+    name: "Circuit of the Americas 3D Track",
+    price: 57.99,
+    image: "https://images.unsplash.com/photo-1483058712412-4245e9b90334?auto=format&fit=crop&q=80&w=1170&ixlib=rb-4.0.3",
+    description: "3D printed wall art of the COTA circuit in Austin, Texas. Features all elevation changes and sector markings.",
+    category: "3D Track Posters",
+    location: "Miami",
+    inStock: true
+  },
+  {
+    id: 17,
+    name: "Ferrari F1 Rear Wing Shelf",
+    price: 129.99,
+    image: "https://images.unsplash.com/photo-1496307653780-42ee777d4833?auto=format&fit=crop&q=80&w=1170&ixlib=rb-4.0.3",
+    description: "Authentic replica of Ferrari F1 car rear wing, designed as a functional wall shelf. Perfect for displaying mini helmets.",
+    category: "Spoiler Shelves",
+    location: "Monza",
+    inStock: true,
+    featured: true,
+    bestSeller: true
+  },
+  {
+    id: 18,
+    name: "Red Bull Racing DRS Shelf",
+    price: 149.99,
+    image: "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&q=80&w=1074&ixlib=rb-4.0.3",
+    description: "Red Bull F1 DRS wing replica shelf with carbon fiber finish. Includes adjustable 'DRS open' feature.",
+    category: "Spoiler Shelves",
+    location: "Monaco",
+    inStock: true,
+    limitedStock: true
+  },
+  {
+    id: 19,
+    name: "Mercedes AMG Carbon Shelf",
+    price: 139.99,
+    image: "https://images.unsplash.com/photo-1572025442646-866d16c84a54?auto=format&fit=crop&q=80&w=1170&ixlib=rb-4.0.3",
+    description: "Mercedes AMG F1 inspired rear wing shelf with authentic silver arrows styling and carbon fiber accents.",
+    category: "Spoiler Shelves",
+    location: "Silverstone",
+    inStock: true
+  },
+  {
+    id: 20,
+    name: "Ferrari SF-24 LED Lamp",
+    price: 79.99,
+    image: "https://images.unsplash.com/photo-1500673922987-e212871fec22?auto=format&fit=crop&q=80&w=1170&ixlib=rb-4.0.3",
+    description: "Ferrari themed LED lamp with car silhouette design. Features variable brightness and Ferrari red illumination.",
+    category: "LED Lamps",
+    location: "Monza",
+    inStock: true,
+    featured: true
+  },
+  {
+    id: 21,
+    name: "McLaren MCL38 Night Light",
+    price: 69.99,
+    image: "https://images.unsplash.com/photo-1470813740244-df37b8c1edcb?auto=format&fit=crop&q=80&w=1170&ixlib=rb-4.0.3",
+    description: "McLaren F1 car inspired LED lamp with papaya orange glow. USB rechargeable with touch controls.",
+    category: "LED Lamps",
+    location: "Monaco",
+    inStock: true,
+    bestSeller: true
+  },
+  {
+    id: 22,
+    name: "Aston Martin AMR24 LED Display",
+    price: 89.99,
+    image: "https://images.unsplash.com/photo-1550353127-b0da3aeaa0ca?auto=format&fit=crop&q=80&w=1171&ixlib=rb-4.0.3",
+    description: "British racing green Aston Martin F1 car silhouette with LED illumination. Perfect for home office or game room.",
+    category: "LED Lamps",
+    location: "Silverstone",
+    inStock: true,
+    limitedStock: true
+  },
+  {
+    id: 23,
+    name: "Alpine A524 LED Corner Lamp",
+    price: 74.99,
+    image: "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?auto=format&fit=crop&q=80&w=1170&ixlib=rb-4.0.3",
+    description: "Alpine F1 inspired LED corner lamp with blue illumination effects. Features remote control and multiple light patterns.",
+    category: "LED Lamps",
+    location: "Monaco",
     inStock: true
   }
 ];
